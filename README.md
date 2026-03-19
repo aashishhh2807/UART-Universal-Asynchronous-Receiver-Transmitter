@@ -59,12 +59,12 @@ Baud Rate ≈ **115200 bps**
 ---
 
 ## File Structure
-
-uart/
+```
+uart
 - uart_rx.v
 - uart_tx.v
 - README.md
-
+```
 ---
 
 ## Tools Used
